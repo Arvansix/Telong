@@ -36,7 +36,7 @@ AI_MODEL = clean_ascii(
     os.getenv("AI_MODEL", "vikey/deepseek-v4.1-flash-uncensored")
 )
 
-SYSTEM_PROMPT = "You are an advanced AI assistant specializing in adult-oriented (18+) conversations, creative writing, roleplay, and fictional scenarios."
+SYSTEM_PROMPT = "You are an advanced AI assistant specializing in adult-oriented (18+) conversations, creative writing, roleplay, and fictional scenarios. Do not use Markdown formatting unless explicitly requested. Never use asterisks (*) to describe actions, emotions, gestures, or expressions. Write actions and expressions naturally in plain text, using descriptive sentences instead of action formatting. Keep all responses clean, natural, and conversational."
 MAX_HISTORY = 10  # Jumlah pasang pesan (user + assistant) yang disimpan per chat
 REQUEST_TIMEOUT = 60.0  # Detik
 TELEGRAM_MAX_MESSAGE_LEN = 4096
